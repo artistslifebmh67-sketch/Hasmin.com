@@ -1,1 +1,172 @@
+<style>
+  /* Base Settings */
+  .hasmin-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 50px 20px;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  /* Marker/Scribble Font Style */
+  .marker-text {
+    font-family: 'Permanent Marker', 'Brush Script MT', cursive; /* Ideally load a custom marker web font */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    line-height: 1.1;
+  }
+
+  /* Left Side: The "Book Page" Subject */
+  .hasmin-left {
+    width: 45%;
+    position: relative;
+    padding-right: 20px;
+  }
+  
+  .book-page-image {
+    width: 100%;
+    height: auto;
+    box-shadow: 15px 0px 30px rgba(0,0,0,0.3); /* Book spine shadow effect */
+    border-radius: 2px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .left-marker-overlay {
+    position: absolute;
+    top: -20px;
+    left: -30px;
+    font-size: 3rem;
+    z-index: 1;
+    transform: rotate(-5deg);
+  }
+
+  /* Right Side: Text & Moodboard */
+  .hasmin-right {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .concept-section h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+  }
+
+  .concept-section p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #333;
+  }
+
+  /* Hasmin Brand Section */
+  .brand-title-wrapper {
+    text-align: center;
+    margin: 40px 0;
+    position: relative;
+  }
+
+  .brand-title {
+    font-size: 3.5rem;
+    display: inline-block;
+    position: relative;
+    z-index: 2;
+  }
+
+  /* CSS Circle to mimic the marker circle around "Hasmin." */
+  .brand-title::after {
+    content: '';
+    position: absolute;
+    top: -10px;
+    left: -20px;
+    right: -20px;
+    bottom: -10px;
+    border: 3px solid #000;
+    border-radius: 50% 40% 60% 30% / 40% 50% 30% 60%; /* Organic imperfect shape */
+    transform: rotate(3deg);
+    z-index: -1;
+  }
+
+  .brand-subtext {
+    font-size: 0.85rem;
+    max-width: 400px;
+    margin: 15px auto 0;
+    line-height: 1.5;
+  }
+
+  /* Clothing Models Grid */
+  .models-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+  }
+
+  .models-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(20%); /* Slight mute for editorial feel */
+    transition: filter 0.3s ease;
+  }
+  
+  .models-grid img:hover {
+    filter: grayscale(0%);
+  }
+
+  /* Responsive Design for Mobile */
+  @media (max-width: 768px) {
+    .hasmin-left, .hasmin-right {
+      width: 100%;
+      padding: 0;
+    }
+    .left-marker-overlay {
+      font-size: 2rem;
+      left: 0;
+    }
+    .brand-title {
+      font-size: 2.5rem;
+    }
+  }
+</style>
+
+<div class="hasmin-container">
+  <div class="hasmin-left">
+    <div class="marker-text left-marker-overlay">MEN OF COLORS</div>
+    <img src="https://via.placeholder.com/600x800?text=Your+Portrait+Here" alt="Main Subject" class="book-page-image">
+    <h2 class="marker-text" style="font-size: 3.5rem; margin-top: -30px; position: relative; z-index: 3;">AUTHENTIC.</h2>
+  </div>
+
+  <div class="hasmin-right">
+    
+    <div class="concept-section">
+      <h3 class="marker-text">THE VISION</h3>
+      <p>"Society tries to box us in, but style is our rebellion. <strong>Men Of Colors</strong> is not just a label; it's a movement against the ordinary. We wear our identity loud, unfiltered, and without apology. This is where streetwear meets raw reality."</p>
+    </div>
+
+    <div class="brand-title-wrapper">
+      <h1 class="marker-text brand-title">Hasmin.</h1>
+      <p class="brand-subtext">Seeking visual references to reflect the climate of our generation. Emphasizing facial expressions, warm tones, and skin pigmentation to interact with elements coherent to our story.</p>
+    </div>
+
+    <div class="models-grid">
+      <img src="https://via.placeholder.com/300x400?text=Model+1" alt="Clothing Model">
+      <img src="https://via.placeholder.com/300x400?text=Model+2" alt="Clothing Model">
+      <img src="https://via.placeholder.com/300x400?text=Model+3" alt="Clothing Model">
+      <img src="https://via.placeholder.com/300x300?text=Detail+Shot" alt="Fabric Detail">
+      <img src="https://via.placeholder.com/300x500?text=Model+4" alt="Clothing Model" style="grid-row: span 2;">
+      <img src="https://via.placeholder.com/300x300?text=Accessories" alt="Accessory">
+    </div>
+
+    <div style="text-align: right; margin-top: 20px;">
+      <h2 class="marker-text" style="font-size: 2.5rem; line-height: 1;">"FASHION IS<br>OUR ARMOR."</h2>
+    </div>
+
+  </div>
+</div>
 
